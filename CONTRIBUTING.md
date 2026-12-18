@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing to **`local-md` (Local Markdown Explorer & Zero-Trust Codelab Viewer)**, created and maintained by **Jerome CG Paquay (`@jpaquay`)**.
 
-This repository adheres to strict **Zero-Trust Security**, **Strict De-ID (Zero PII)**, and **CC BY-SA 4.0** open collaboration standards.
+This repository adheres to strict **Zero-Trust Security**, **Strict De-ID (Zero PII)**, and **CC BY-NC-SA 4.0** open collaboration standards.
 
 ---
 
@@ -55,4 +55,4 @@ npm run dev
 
 ## 📜 License Agreement
 
-By contributing to `local-md`, you agree that your contributions will be licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (`CC BY-SA 4.0`)**, attributed to **Jerome CG Paquay (`@jpaquay`)** and project contributors. See [LICENSE](./LICENSE) for full details.
+By contributing to `local-md`, you agree that your contributions will be licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (`CC BY-NC-SA 4.0`)**, attributed to **Jerome CG Paquay (`@jpaquay`)** and project contributors. See [LICENSE.md](./LICENSE.md) for full details.
